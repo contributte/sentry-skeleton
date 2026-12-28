@@ -15,6 +15,16 @@ sentry:
 	client:
 		dsn: "https://FILLME@FILLME.ingest.sentry.io/1FILLME"
 		prefixes: [%rootDir%]
+		# Sentry SDK 5 collects more data by default (e.g. IP address, cookies and request body)
+		data_collection:
+			user_info: false
+			cookies: [mode: "off"] # quoted, off is boolean in NEON
+			http_bodies: [incomingRequest]
+			http_headers:
+				request: [mode: denyList, terms: [x-forwarded-for, x-real-ip, forwarded]]
+			gen_ai: [inputs: false, outputs: false]
+			database_query_data: false
+			queues: false
 
 # ======================================
 # Services =============================
