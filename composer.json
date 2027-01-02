@@ -13,7 +13,7 @@
   "require": {
     "php": ">=8.4",
     "contributte/nella": "^0.3",
-    "contributte/sentry": "^0.5"
+    "contributte/sentry": "^0.6"
   },
   "require-dev": {
     "contributte/qa": "^0.4",
@@ -36,8 +36,7 @@
   "config": {
     "sort-packages": true,
     "allow-plugins": {
-      "dealerdirect/phpcodesniffer-composer-installer": true,
-      "php-http/discovery": true
+      "dealerdirect/phpcodesniffer-composer-installer": true
     }
   }
 }

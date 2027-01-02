@@ -12,12 +12,12 @@ class HomePresenter extends BasePresenter
 
 	public function handleException(): void
 	{
-		throw new RuntimeException(sprintf('This is example error. Date is "%s"', date('d.m.Y HH:mm:ss')));
+		throw new RuntimeException(sprintf('This is example error. Date is "%s"', date('d.m.Y H:i:s')));
 	}
 
 	public function handleError(): void
 	{
-		Debugger::log(sprintf('This is example log. Date is "%s"', date('d.m.Y HH:mm:ss')), ILogger::ERROR);
+		Debugger::log(sprintf('This is example log. Date is "%s"', date('d.m.Y H:i:s')), ILogger::ERROR);
 	}
 
 }
